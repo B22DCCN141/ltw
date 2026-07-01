@@ -1,0 +1,118 @@
+/* Thanh bên (Sidebar) */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 200px;
+    background-color: #000;
+    color: #fff;
+    padding-top: 50px;
+    overflow-y: auto;
+}
+
+/* Liên kết trong thanh bên */
+.sidebar .nav-link {
+    color: #fff;
+}
+
+/* Hiệu ứng khi di chuột hoặc trạng thái active của liên kết */
+.sidebar .nav-link:hover, .sidebar .nav-link.active {
+    background-color: #333;
+}
+
+/* Nội dung chính */
+.content {
+    margin-left: 200px; /* Khoảng cách để tránh chồng lấn với sidebar */
+    padding: 0; /* Loại bỏ padding thừa */
+}
+
+/* Tiêu đề */
+.header {
+    background-color: #000;
+    color: #fff;
+    padding: 10px 20px; /* Giảm padding để gọn hơn */
+    border-radius: 0 5px 5px 0; /* Bo góc phải, không bo góc trái để liền với sidebar */
+    margin: 0; /* Loại bỏ margin thừa */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    min-height: 60px; /* Giảm chiều cao header */
+    max-width: 1310px; /* Điều chỉnh theo nhu cầu */
+}
+
+/* Tiêu đề cấp 2 trong header */
+.header h2 {
+    font-size: 1.5rem; /* Giảm kích thước chữ */
+    margin: 0;
+}
+
+/* Văn bản vai trò trong header */
+.header p {
+    font-size: 0.9rem; /* Giảm kích thước chữ vai trò */
+    margin: 0 20px 0 0; /* Khoảng cách nhỏ hơn */
+}
+
+/* Nút đăng xuất trong header */
+.header .btn-danger {
+    color: #fff;
+    padding: 5px 15px; /* Nút nhỏ hơn */
+    font-size: 0.9rem;
+}
+
+/* Vùng chứa biểu đồ */
+.chart-container {
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+/* Thẻ thống kê */
+.stats-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+/* Hiệu ứng khi di chuột vào thẻ thống kê */
+.stats-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Biểu tượng trong thẻ thống kê */
+.stats-card i {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+/* Tiêu đề cấp 5 trong thẻ thống kê */
+.stats-card h5 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+/* Số liệu trong thẻ thống kê */
+.stats-card .count {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* Màu nền cho các loại thẻ thống kê */
+.bg-total { background-color: #007bff; color: white; }
+.bg-vip { background-color: #ff6b6b; color: white; }
+.bg-thuong { background-color: #4bc0c0; color: white; }
+.bg-moi { background-color: #ffcd38; color: white; }
+
+/* Nội dung tab */
+.tab-content {
+    padding: 20px; /* Khôi phục padding cho nội dung tab */
+}
+
+/* Bảng responsive */
+.table-responsive {
+    max-width: 1300px; /* Điều chỉnh theo nhu cầu */
+    margin: 10px;
+}

@@ -1,0 +1,246 @@
+/* Style cho form đăng nhập (overlay) */
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+.login-container, .register-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    z-index: 1001;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #0d6efd;
+}
+
+.login-container h2, .register-container h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #0d6efd;
+}
+
+.login-container input, .register-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #0d6efd;
+    border-radius: 8px;
+    box-sizing: box-sizing;
+}
+
+.login-container button , .register-container button{
+    width: 100%;
+    padding: 10px;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.login-container button:hover, .register-container button:hover{
+    background-color: #0a58ca;
+}
+
+/* Style cho hiệu ứng blur */
+.blur-effect {
+    filter: blur(5px);
+    transition: filter 0.3s ease;
+}
+
+/* Style cho navbar */
+.navbar {
+    padding: 1rem;
+    background-color: #0d6efd !important;
+}
+
+.navbar-brand {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #fff !important;
+}
+
+.dropdown-menu {
+    min-width: 10rem;
+    background-color: #fff; /* Dropdown màu trắng */
+    border: 1px solid #0d6efd;
+}
+
+.dropdown-item {
+    padding: 0.5rem 1rem;
+    color: #0d6efd; /* Màu chữ xanh biển */
+}
+
+.dropdown-item:hover {
+    background-color: #e7f1ff;
+}
+
+.dropdown-divider {
+    border-top: 1px solid #0d6efd;
+}
+
+/* Style cho bảng thông tin người dùng */
+.user-details {
+    background-color: #e7f1ff;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #0d6efd;
+}
+
+.user-details h3 {
+    margin-bottom: 15px;
+    color: #0d6efd;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+}
+
+.table th {
+    background-color: #cce5ff;
+    width: 30%;
+    color: #0d6efd;
+}
+
+.table td {
+    background-color: #fff;
+    color: #0d6efd;
+}
+
+/* Style cho bảng khách hàng VIP */
+.vip-stats {
+    background-color: #e7f1ff;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #0d6efd;
+}
+
+.vip-stats h3 {
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #0d6efd;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    color: #fff;
+}
+
+.vip-card {
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #0d6efd;
+    border-radius: 15px;
+    background-color: #fff;
+}
+
+.vip-card img {
+    border: 2px solid #0d6efd;
+}
+
+.vip-card p {
+    color: #0d6efd;
+}
+
+/* Style cho khách hàng tiêu biểu và mới */
+.vip-stats.p-3 {
+    border-radius: 15px;
+    background-color: #fff;
+    border: 1px solid #0d6efd;
+}
+
+.vip-stats.p-3 h3 {
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #0d6efd;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    color: #fff;
+}
+
+.vip-stats.p-3 .border-bottom {
+    border-bottom: 1px dashed #0d6efd !important;
+}
+
+.vip-stats .d-flex {
+    justify-content: flex-start; /* Căn trái danh sách */
+}
+
+.vip-stats .d-flex img {
+    border: 2px solid #0d6efd;
+}
+
+.vip-stats .d-flex p {
+    color: #0d6efd;
+    margin-left: 10px; /* Khoảng cách giữa avatar và tên */
+    margin-bottom: 0;
+}
+
+/* Style cho footer */
+.footer {
+    background-color: #000; /* Thay đổi nền chân trang thành phông đen */
+    color: #fff;
+    padding: 20px 0;
+}
+
+.footer h5 {
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.footer p {
+    margin-bottom: 0;
+}
+
+#map {
+    margin-bottom: 10px;
+}
+
+/* Style cho nút trong navbar (nếu cần) */
+.btn-outline-light {
+    border-color: #fff;
+    color: #fff;
+}
+
+.btn-outline-light:hover {
+    background-color: #fff;
+    color: #0d6efd;
+}
+.banner {
+    position: relative;
+    z-index: 5;
+}
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.content {
+    padding-top: 5px; /* Đẩy nội dung xuống dưới header */
+}
+.error-messages {
+    margin-bottom: 15px;
+}
+.error-messages ul {
+    margin: 0;
+    padding-left: 20px;
+}
+.error-messages li {
+    font-size: 0.9em;
+}
